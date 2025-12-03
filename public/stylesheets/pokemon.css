@@ -1,0 +1,103 @@
+.pokemon-container {
+    width: 90%;
+    max-width: 800px; 
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+}
+
+.pokemon-image-container {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.pokemon-image {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+}
+
+.pokemon-title {
+    text-align: center;
+    font-size: 2.2em;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #303f9f;
+}
+
+.pokemon-meta {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 0.9em;
+    color: #666;
+}
+
+.meta-item {
+    margin: 0 10px;
+}
+
+.pokemon-info {
+    padding: 0 20px;
+}
+
+.info-title {
+    font-size: 1.5em;
+    font-weight: normal;
+    color: #444;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.general-text {
+    font-size: 1em;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.section-text {
+    font-size: 0.95em;
+    line-height: 1.5;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.action-section {
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.btn-back {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #303f9f;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-back:hover {
+    background-color: #3f51b5;
+}
+
+.code-example {
+    margin-top: 40px;
+    padding: 15px;
+    background-color: #f0f0f0;
+    border-left: 5px solid #ccc;
+    font-family: monospace;
+    font-size: 0.85em;
+    white-space: pre-wrap;
+    overflow-x: auto;
+    color: #333;
+}
+
+.pokemon-link {
+    text-decoration: none;
+    color: inherit; 
+}
